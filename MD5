@@ -1,0 +1,12 @@
+b87975a7858a607f35fe7c98f2bfde70 *DESCRIPTION
+ae3f727e117afae3d569d43bbf9bd4d1 *LICENSE
+09a062641b08f92805efca239fb67326 *NAMESPACE
+9e75c2f3feb491ba95a8a3bc156531d2 *NEWS.md
+9662db7f3f313c16f5f9bfee58cf10b4 *R/gtakeout-package.R
+b404b687bd37990295c3bbba1a3bbfc3 *R/gtakeout_reviews.R
+5d7e007ffe336f50b5067a38f036de05 *README.md
+5bb86f3c99043b4f62a896949ce0e8ce *inst/extdata/takeout-example.zip
+07b7d81cc0975d9f77d06d22bc930894 *man/gtakeout-package.Rd
+79f5e339ab1df535b0c7a4fcc87d1d98 *man/gtakeout_reviews.Rd
+7e7edbfa3189d250b46651d253af422a *tests/testthat.R
+fe5d01db2aaffd969b238d3d72ee48e7 *tests/testthat/test-gtakeout_reviews.R
